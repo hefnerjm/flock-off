@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-23T21:30:16.179Z",
+  "lastUpdated": "2026-11-30T22:39:31.874Z",
   "counts": {
-    "bexar": 463,
-    "texas": 17609,
-    "national": 148117
+    "bexar": 574,
+    "texas": 17625,
+    "national": 148851
   },
   "source": "OpenStreetMap contributors, via Overpass API",
   "license": "ODbL"
