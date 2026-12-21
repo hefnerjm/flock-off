@@ -10927,14 +10927,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.6371387,
-          29.4431781
+          -98.6373066,
+          29.4430935
         ]
       },
       "properties": {
         "osm_id": 14091512301,
         "camera:type": "fixed",
-        "direction": "27",
+        "direction": "359",
         "man_made": "surveillance",
         "manufacturer": "Motorola Solutions",
         "manufacturer:wikidata": "Q634815",
@@ -12767,8 +12767,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -98.3344927,
-          29.4888315
+          -98.3345558,
+          29.4888101
         ]
       },
       "properties": {
@@ -12797,6 +12797,50 @@
         "osm_id": 14459062801,
         "camera:type": "fixed",
         "direction": "147",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14473448101,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.335512,
+          29.4888075
+        ]
+      },
+      "properties": {
+        "osm_id": 14473448101,
+        "camera:type": "fixed",
+        "direction": "240",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14482073201,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.5256313,
+          29.355765
+        ]
+      },
+      "properties": {
+        "osm_id": 14482073201,
+        "camera:type": "fixed",
+        "direction": "89",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
