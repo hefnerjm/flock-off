@@ -121,8 +121,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.287827,
-          32.877122
+          -97.2878485,
+          32.8771206
         ]
       },
       "properties": {
@@ -32011,31 +32011,6 @@
     },
     {
       "type": "Feature",
-      "id": 12812173836,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -101.8148156,
-          35.2076805
-        ]
-      },
-      "properties": {
-        "osm_id": 12812173836,
-        "camera:mount": "pole",
-        "camera:type": "fixed",
-        "direction": "160",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "operator": "Amarillo Police Department",
-        "operator:wikidata": "Q134509542",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 12812374576,
       "geometry": {
         "type": "Point",
@@ -46887,50 +46862,6 @@
     },
     {
       "type": "Feature",
-      "id": 13073384696,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.1443712,
-          32.0244011
-        ]
-      },
-      "properties": {
-        "osm_id": 13073384696,
-        "camera:type": "fixed",
-        "direction": "130",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13073384873,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.162322,
-          32.0259995
-        ]
-      },
-      "properties": {
-        "osm_id": 13073384873,
-        "camera:type": "fixed",
-        "direction": "42",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 13073385910,
       "geometry": {
         "type": "Point",
@@ -46987,28 +46918,6 @@
         "osm_id": 13073400742,
         "camera:type": "fixed",
         "direction": "167",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13073406925,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.1626362,
-          32.0257807
-        ]
-      },
-      "properties": {
-        "osm_id": 13073406925,
-        "camera:type": "fixed",
-        "direction": "266",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -50823,51 +50732,7 @@
       "properties": {
         "osm_id": 13098512158,
         "camera:type": "fixed",
-        "direction": "50",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "traffic",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13098522421,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.1571763,
-          32.0274102
-        ]
-      },
-      "properties": {
-        "osm_id": 13098522421,
-        "camera:type": "fixed",
-        "direction": "230",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "traffic",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13098522555,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.1568943,
-          32.0272548
-        ]
-      },
-      "properties": {
-        "osm_id": 13098522555,
-        "camera:type": "fixed",
-        "direction": "60",
+        "direction": "138",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -126772,7 +126637,7 @@
       "properties": {
         "osm_id": 13347263301,
         "camera:type": "fixed",
-        "direction": "338-23",
+        "direction": "161-206",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -130001,72 +129866,6 @@
     },
     {
       "type": "Feature",
-      "id": 13354498601,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.8894514,
-          29.7126498
-        ]
-      },
-      "properties": {
-        "osm_id": 13354498601,
-        "camera:type": "fixed",
-        "direction": "13-58",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13354498901,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.8894045,
-          29.7120208
-        ]
-      },
-      "properties": {
-        "osm_id": 13354498901,
-        "camera:type": "fixed",
-        "direction": "73-118",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13354499401,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.8907403,
-          29.7127473
-        ]
-      },
-      "properties": {
-        "osm_id": 13354499401,
-        "camera:type": "fixed",
-        "direction": "242-287",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 13354501313,
       "geometry": {
         "type": "Point",
@@ -132359,28 +132158,6 @@
         "manufacturer": "Leonardo",
         "manufacturer:wikidata": "Q910379",
         "surveillance": "alpr",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13357896603,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.0522855,
-          29.7321304
-        ]
-      },
-      "properties": {
-        "osm_id": 13357896603,
-        "camera:type": "fixed",
-        "direction": "19-64",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
         "surveillance:type": "ALPR",
         "surveillance:zone": "traffic"
       }
@@ -162003,28 +161780,6 @@
     },
     {
       "type": "Feature",
-      "id": 13469257201,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.0614974,
-          29.7177328
-        ]
-      },
-      "properties": {
-        "osm_id": 13469257201,
-        "camera:type": "fixed",
-        "direction": "93-138",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 13469313401,
       "geometry": {
         "type": "Point",
@@ -162936,28 +162691,6 @@
         "osm_id": 13474953401,
         "camera:type": "fixed",
         "direction": "213-258",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13474953901,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -99.0609851,
-          29.7169584
-        ]
-      },
-      "properties": {
-        "osm_id": 13474953901,
-        "camera:type": "fixed",
-        "direction": "100-145",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -168826,28 +168559,6 @@
         "osm_id": 13516887802,
         "camera:type": "fixed",
         "direction": "258-303",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13516918002,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.0957466,
-          33.191765
-        ]
-      },
-      "properties": {
-        "osm_id": 13516918002,
-        "camera:type": "fixed",
-        "direction": "0",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -186952,28 +186663,6 @@
         "camera:mount": "post",
         "camera:type": "fixed",
         "direction": "201",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 13591146401,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.6262884,
-          32.7828671
-        ]
-      },
-      "properties": {
-        "osm_id": 13591146401,
-        "camera:type": "fixed",
-        "direction": "143",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -211394,7 +211083,7 @@
       "properties": {
         "osm_id": 13691863530,
         "camera:type": "fixed",
-        "direction": "250",
+        "direction": "180",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -252768,7 +252457,7 @@
       "properties": {
         "osm_id": 13872631101,
         "camera:type": "fixed",
-        "direction": "58",
+        "direction": "264",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -269374,28 +269063,6 @@
     },
     {
       "type": "Feature",
-      "id": 13929682301,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.4952466,
-          33.0230049
-        ]
-      },
-      "properties": {
-        "osm_id": 13929682301,
-        "camera:type": "fixed",
-        "direction": "45",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 13929688201,
       "geometry": {
         "type": "Point",
@@ -278932,8 +278599,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -97.0444634,
-          33.4808996
+          -97.0443384,
+          33.4808106
         ]
       },
       "properties": {
@@ -280522,7 +280189,7 @@
       "properties": {
         "osm_id": 13965179301,
         "camera:type": "fixed",
-        "direction": "314",
+        "direction": "86",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -309550,28 +309217,6 @@
     },
     {
       "type": "Feature",
-      "id": 14031986901,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.530991,
-          33.3159595
-        ]
-      },
-      "properties": {
-        "osm_id": 14031986901,
-        "camera:type": "fixed",
-        "direction": "0",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 14031988101,
       "geometry": {
         "type": "Point",
@@ -309583,7 +309228,7 @@
       "properties": {
         "osm_id": 14031988101,
         "camera:type": "fixed",
-        "direction": "0;0;160",
+        "direction": "80;260",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -321603,28 +321248,6 @@
         "osm_id": 14057489401,
         "camera:type": "fixed",
         "direction": "93",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 14057492801,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.6997334,
-          32.9680337
-        ]
-      },
-      "properties": {
-        "osm_id": 14057492801,
-        "camera:type": "fixed",
-        "direction": "194",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -356666,29 +356289,6 @@
     },
     {
       "type": "Feature",
-      "id": 14133688401,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -96.6998427,
-          32.9830997
-        ]
-      },
-      "properties": {
-        "osm_id": 14133688401,
-        "camera:mount": "traffic_signals",
-        "camera:type": "fixed",
-        "direction": "0",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 14133689201,
       "geometry": {
         "type": "Point",
@@ -386043,29 +385643,6 @@
     },
     {
       "type": "Feature",
-      "id": 14393559301,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -100.4847893,
-          28.6998192
-        ]
-      },
-      "properties": {
-        "osm_id": 14393559301,
-        "camera:mount": "pole",
-        "camera:type": "fixed",
-        "direction": "0;64;118;182;265",
-        "man_made": "surveillance",
-        "manufacturer": "Flock Safety",
-        "manufacturer:wikidata": "Q108485435",
-        "surveillance": "public",
-        "surveillance:type": "ALPR",
-        "surveillance:zone": "traffic"
-      }
-    },
-    {
-      "type": "Feature",
       "id": 14393678101,
       "geometry": {
         "type": "Point",
@@ -388588,8 +388165,10 @@
       },
       "properties": {
         "osm_id": 14455973701,
+        "camera:mount": "pole",
         "camera:type": "fixed",
         "direction": "313",
+        "electricity": "solar",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -388610,8 +388189,10 @@
       },
       "properties": {
         "osm_id": 14455976201,
+        "camera:mount": "traffic_signals",
         "camera:type": "fixed",
         "direction": "313",
+        "electricity": "solar",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -390205,7 +389786,7 @@
       "properties": {
         "osm_id": 14497722401,
         "camera:type": "fixed",
-        "direction": "199",
+        "direction": "47",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
@@ -390648,6 +390229,926 @@
         "osm_id": 14508987701,
         "camera:type": "fixed",
         "direction": "275",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14510650001,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.4652417,
+          28.7089547
+        ]
+      },
+      "properties": {
+        "osm_id": 14510650001,
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "direction": "0;298;226;153;72",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14511517202,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.8487388,
+          35.2934067
+        ]
+      },
+      "properties": {
+        "osm_id": 14511517202,
+        "camera:type": "fixed",
+        "direction": "338",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14511650803,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.4999455,
+          30.0008353
+        ]
+      },
+      "properties": {
+        "osm_id": 14511650803,
+        "camera:type": "fixed",
+        "direction": "323",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14511735401,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.1046172,
+          33.4283945
+        ]
+      },
+      "properties": {
+        "osm_id": 14511735401,
+        "camera:type": "fixed",
+        "direction": "0",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14512388701,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.3849351,
+          31.8820558
+        ]
+      },
+      "properties": {
+        "osm_id": 14512388701,
+        "camera:type": "fixed",
+        "direction": "124",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14512444602,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.1085777,
+          33.4434686
+        ]
+      },
+      "properties": {
+        "osm_id": 14512444602,
+        "camera:type": "fixed",
+        "direction": "0",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14512556701,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.8943022,
+          29.7142349
+        ]
+      },
+      "properties": {
+        "osm_id": 14512556701,
+        "camera:type": "fixed",
+        "direction": "273",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14512716101,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5068871,
+          31.4049128
+        ]
+      },
+      "properties": {
+        "osm_id": 14512716101,
+        "camera:type": "fixed",
+        "direction": "256",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513169901,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8817364,
+          26.1596369
+        ]
+      },
+      "properties": {
+        "osm_id": 14513169901,
+        "camera:type": "fixed",
+        "direction": "249",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513188957,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.2923712,
+          30.6118107
+        ]
+      },
+      "properties": {
+        "osm_id": 14513188957,
+        "camera:type": "fixed",
+        "direction": "65",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513200201,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8894196,
+          26.1595113
+        ]
+      },
+      "properties": {
+        "osm_id": 14513200201,
+        "camera:type": "fixed",
+        "direction": "245",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513326301,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.5194011,
+          32.8741805
+        ]
+      },
+      "properties": {
+        "osm_id": 14513326301,
+        "camera:type": "fixed",
+        "direction": "343",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513751601,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.6265483,
+          32.7832501
+        ]
+      },
+      "properties": {
+        "osm_id": 14513751601,
+        "camera:mount": "traffic_signals",
+        "camera:type": "fixed",
+        "direction": "35",
+        "man_made": "surveillance",
+        "manufacturer": "Motorola Solutions",
+        "manufacturer:wikidata": "Q634815",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513751602,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.6266896,
+          32.783114
+        ]
+      },
+      "properties": {
+        "osm_id": 14513751602,
+        "camera:mount": "traffic_signals",
+        "camera:type": "fixed",
+        "direction": "123",
+        "man_made": "surveillance",
+        "manufacturer": "Motorola Solutions",
+        "manufacturer:wikidata": "Q634815",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513752401,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.6267263,
+          32.7833726
+        ]
+      },
+      "properties": {
+        "osm_id": 14513752401,
+        "camera:mount": "traffic_signals",
+        "camera:type": "fixed",
+        "direction": "301",
+        "man_made": "surveillance",
+        "manufacturer": "Motorola Solutions",
+        "manufacturer:wikidata": "Q634815",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14513752402,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.6268711,
+          32.7832576
+        ]
+      },
+      "properties": {
+        "osm_id": 14513752402,
+        "camera:mount": "traffic_signals",
+        "camera:type": "fixed",
+        "direction": "208",
+        "man_made": "surveillance",
+        "manufacturer": "Motorola Solutions",
+        "manufacturer:wikidata": "Q634815",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14514513701,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7225494,
+          30.6338562
+        ]
+      },
+      "properties": {
+        "osm_id": 14514513701,
+        "camera:type": "fixed",
+        "direction": "147",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516065901,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6708127,
+          30.6210832
+        ]
+      },
+      "properties": {
+        "osm_id": 14516065901,
+        "camera:type": "fixed",
+        "direction": "17",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516086501,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8568721,
+          32.7470088
+        ]
+      },
+      "properties": {
+        "osm_id": 14516086501,
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "direction": "193",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516116301,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0069433,
+          32.6732955
+        ]
+      },
+      "properties": {
+        "osm_id": 14516116301,
+        "camera:type": "fixed",
+        "direction": "152",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516304606,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.8289983,
+          29.750242
+        ]
+      },
+      "properties": {
+        "osm_id": 14516304606,
+        "camera:type": "fixed",
+        "direction": "20",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516375401,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8569116,
+          32.7476398
+        ]
+      },
+      "properties": {
+        "osm_id": 14516375401,
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "direction": "202",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516419601,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.7631535,
+          32.8658491
+        ]
+      },
+      "properties": {
+        "osm_id": 14516419601,
+        "camera:mount": "trailer",
+        "camera:type": "panning",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516434502,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.7634786,
+          32.8666543
+        ]
+      },
+      "properties": {
+        "osm_id": 14516434502,
+        "camera:mount": "trailer",
+        "camera:type": "panning",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516628501,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.4218361,
+          32.6132319
+        ]
+      },
+      "properties": {
+        "osm_id": 14516628501,
+        "camera:type": "fixed",
+        "direction": "3",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516632301,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.4172725,
+          32.6154824
+        ]
+      },
+      "properties": {
+        "osm_id": 14516632301,
+        "camera:type": "fixed",
+        "direction": "83",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14516636801,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.765488,
+          32.8658168
+        ]
+      },
+      "properties": {
+        "osm_id": 14516636801,
+        "camera:mount": "trailer",
+        "camera:type": "panning",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14517131401,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.3306382,
+          33.9258414
+        ]
+      },
+      "properties": {
+        "osm_id": 14517131401,
+        "camera:type": "fixed",
+        "direction": "110",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14519117101,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.1072554,
+          30.4202238
+        ]
+      },
+      "properties": {
+        "osm_id": 14519117101,
+        "camera:type": "fixed",
+        "direction": "284",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14519427001,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8630511,
+          32.7588658
+        ]
+      },
+      "properties": {
+        "osm_id": 14519427001,
+        "camera:type": "fixed",
+        "direction": "39",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14519948701,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8555121,
+          32.7631333
+        ]
+      },
+      "properties": {
+        "osm_id": 14519948701,
+        "camera:mount": "trailer",
+        "camera:type": "panning",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14520039801,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0955367,
+          32.0328547
+        ]
+      },
+      "properties": {
+        "osm_id": 14520039801,
+        "camera:type": "fixed",
+        "direction": "150",
+        "man_made": "surveillance",
+        "manufacturer": "Rekor",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14520076201,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.2697521,
+          31.2665976
+        ]
+      },
+      "properties": {
+        "osm_id": 14520076201,
+        "camera:type": "fixed",
+        "direction": "72",
+        "man_made": "surveillance",
+        "manufacturer": "Rekor",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14520088001,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.534571,
+          30.9576181
+        ]
+      },
+      "properties": {
+        "osm_id": 14520088001,
+        "camera:type": "fixed",
+        "direction": "181",
+        "man_made": "surveillance",
+        "manufacturer": "Rekor",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14521712601,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.399062,
+          29.7696864
+        ]
+      },
+      "properties": {
+        "osm_id": 14521712601,
+        "camera:type": "fixed",
+        "direction": "91",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14521719901,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.1759082,
+          26.1935213
+        ]
+      },
+      "properties": {
+        "osm_id": 14521719901,
+        "camera:type": "fixed",
+        "direction": "186",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14521750301,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.0563609,
+          29.627517
+        ]
+      },
+      "properties": {
+        "osm_id": 14521750301,
+        "camera:type": "fixed",
+        "direction": "70",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14522095801,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.5310586,
+          33.3159663
+        ]
+      },
+      "properties": {
+        "osm_id": 14522095801,
+        "camera:type": "fixed",
+        "direction": "70;250",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14524554101,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.134639,
+          35.2061469
+        ]
+      },
+      "properties": {
+        "osm_id": 14524554101,
+        "camera:type": "fixed",
+        "direction": "0",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14526086601,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7732297,
+          30.1909743
+        ]
+      },
+      "properties": {
+        "osm_id": 14526086601,
+        "camera:type": "fixed",
+        "direction": "217",
+        "man_made": "surveillance",
+        "manufacturer": "Flock Safety",
+        "manufacturer:wikidata": "Q108485435",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14527117101,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.8335063,
+          30.4800752
+        ]
+      },
+      "properties": {
+        "osm_id": 14527117101,
+        "camera:type": "fixed",
+        "direction": "88;323",
+        "man_made": "surveillance",
+        "manufacturer": "Genetec",
+        "manufacturer:wikidata": "Q30295174",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14528861501,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.8966618,
+          31.5165587
+        ]
+      },
+      "properties": {
+        "osm_id": 14528861501,
+        "camera:type": "fixed",
+        "direction": "139",
         "man_made": "surveillance",
         "manufacturer": "Flock Safety",
         "manufacturer:wikidata": "Q108485435",
